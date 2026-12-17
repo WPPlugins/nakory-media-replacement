@@ -1,0 +1,705 @@
+# Copyright (C) 2026 Nakory
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nakory Media Replacement 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nakory-media-replacement\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T09:45:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nakory-media-replacement\n"
+
+#. Plugin Name of the plugin
+#: nakory-media-replacement.php
+msgid "Nakory Media Replacement"
+msgstr ""
+
+#. Description of the plugin
+#: nakory-media-replacement.php
+msgid "Replaces a file of the media library with a new one: every link keeps working, the new file is checked before it is accepted, and any replacement can be rolled back."
+msgstr ""
+
+#. Author of the plugin
+#: nakory-media-replacement.php
+msgid "Nakory"
+msgstr ""
+
+#. translators: %s: current PHP version.
+#: nakory-media-replacement.php:37
+#, php-format
+msgid "Nakory Media Replacement requires PHP 8.3 or newer. Your server runs PHP %s."
+msgstr ""
+
+#: src/Admin/Hub.php:41
+msgid "Replaces a file of the media library with a new one: every link keeps working, and any replacement can be rolled back."
+msgstr ""
+
+#: src/Admin/Hub.php:43
+msgid "The address of the file stays the same"
+msgstr ""
+
+#: src/Admin/Hub.php:44
+msgid "Security check of the new file"
+msgstr ""
+
+#: src/Admin/Hub.php:45
+msgid "Comparison and the list of places before the replacement"
+msgstr ""
+
+#: src/Admin/Hub.php:46
+msgid "History of versions and rollback"
+msgstr ""
+
+#: src/Admin/Hub.php:47
+msgid "Works with caching plugins and page builders"
+msgstr ""
+
+#: src/Admin/Hub.php:53
+#: src/Admin/LogPage.php:67
+#: src/Admin/LogPage.php:68
+#: src/Admin/LogPage.php:112
+#: src/Admin/ScreenHead.php:31
+msgid "Replacement log"
+msgstr ""
+
+#: src/Admin/LogPage.php:117
+msgid "Search by file name"
+msgstr ""
+
+#: src/Admin/LogTable.php:66
+#: src/Admin/MediaScreens.php:46
+msgid "File"
+msgstr ""
+
+#: src/Admin/LogTable.php:67
+msgid "What changed"
+msgstr ""
+
+#: src/Admin/LogTable.php:68
+msgid "Who"
+msgstr ""
+
+#: src/Admin/LogTable.php:69
+msgid "When"
+msgstr ""
+
+#: src/Admin/LogTable.php:70
+msgid "Result"
+msgstr ""
+
+#: src/Admin/LogTable.php:71
+#: src/Admin/LogTable.php:172
+msgid "Rollback"
+msgstr ""
+
+#: src/Admin/LogTable.php:104
+msgid "No replacements found. Open the media library and choose “Replace file” next to any file."
+msgstr ""
+
+#: src/Admin/LogTable.php:121
+msgid "All actions"
+msgstr ""
+
+#: src/Admin/LogTable.php:123
+msgid "Replacements"
+msgstr ""
+
+#: src/Admin/LogTable.php:124
+msgid "Rollbacks"
+msgstr ""
+
+#: src/Admin/LogTable.php:130
+msgid "All results"
+msgstr ""
+
+#: src/Admin/LogTable.php:132
+#: src/Admin/LogTable.php:209
+msgid "Done"
+msgstr ""
+
+#: src/Admin/LogTable.php:133
+#: src/Admin/LogTable.php:210
+msgid "Failed"
+msgstr ""
+
+#: src/Admin/LogTable.php:134
+#: src/Admin/LogTable.php:211
+msgid "In progress"
+msgstr ""
+
+#: src/Admin/LogTable.php:145
+msgid "All users"
+msgstr ""
+
+#: src/Admin/LogTable.php:148
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/LogTable.php:172
+msgid "Replacement"
+msgstr ""
+
+#. translators: %s: number of places.
+#: src/Admin/LogTable.php:178
+#: src/Admin/Strings.php:58
+#, php-format
+msgid "Places with updated links: %s"
+msgstr ""
+
+#: src/Admin/LogTable.php:229
+msgid "The old version is no longer stored"
+msgstr ""
+
+#: src/Admin/LogTable.php:232
+#: src/Admin/Strings.php:63
+msgid "Roll back"
+msgstr ""
+
+#: src/Admin/LogTable.php:252
+msgid "Deleted user"
+msgstr ""
+
+#: src/Admin/MediaScreens.php:79
+#: src/Admin/MediaScreens.php:113
+#: src/Admin/Strings.php:26
+msgid "Replace file"
+msgstr ""
+
+#: src/Admin/MediaScreens.php:89
+msgid "Upload a new file in place of this one. Links keep working, the old version stays in the history."
+msgstr ""
+
+#: src/Admin/ScreenHead.php:34
+#: src/Admin/SettingsPage.php:100
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/ScreenHead.php:47
+msgid "All Nakory plugins"
+msgstr ""
+
+#: src/Admin/ScreenHead.php:50
+msgid "Plugin screens"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:70
+#: src/Admin/SettingsPage.php:146
+msgid "Media replacement settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:71
+msgid "Media Replacement"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:137
+msgid "File types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:137
+msgid "Which files may be uploaded as a replacement. A file is replaced only by a file of the same kind."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:138
+msgid "Security"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:138
+msgid "Every file is checked by its name and its content. Files with program code are always refused."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:139
+msgid "Access"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:139
+msgid "Users also need the right to edit the file itself: authors can only replace their own files."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:140
+#: src/Admin/Strings.php:30
+msgid "History"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:140
+msgid "Old versions are kept in a protected folder and take up disk space."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:141
+msgid "Data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:174
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:188
+msgid "Images"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:189
+msgid "Documents"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:190
+msgid "Audio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:191
+msgid "Video"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:192
+msgid "Archives"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:195
+msgid "SVG works only where the site already allows uploading SVG files, for example with an SVG plugin. Every SVG is cleaned: scripts, event handlers and links to other sites are removed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:196
+msgid "This site does not allow SVG now."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:197
+msgid "The files inside an archive are not checked."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:210
+msgid "Refuse documents with scripts and macros"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:210
+msgid "PDF files with JavaScript and office documents with macros. Switch it off only if you replace interactive PDF forms."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:213
+msgid "Largest file, MB"
+msgstr ""
+
+#. translators: %s: size, e.g. "64 MB".
+#: src/Admin/SettingsPage.php:217
+#, php-format
+msgid "0 means the limit of the server: %s."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:226
+msgid "Who may replace files and roll back"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:228
+msgid "Administrators always have access."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:235
+msgid "Versions of one file"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:235
+msgid "When there are more, the oldest one is deleted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:236
+msgid "Keep versions, days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:236
+msgid "0 means without a time limit."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:243
+msgid "Delete all data together with the plugin"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:243
+msgid "Old versions, the log, redirects of old addresses and these settings. The current files stay."
+msgstr ""
+
+#: src/Admin/Strings.php:27
+msgid "Close"
+msgstr ""
+
+#: src/Admin/Strings.php:28
+msgid "New file"
+msgstr ""
+
+#: src/Admin/Strings.php:29
+msgid "Where it is used"
+msgstr ""
+
+#: src/Admin/Strings.php:31
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/Strings.php:32
+msgid "Drop the new file here"
+msgstr ""
+
+#: src/Admin/Strings.php:33
+msgid "Choose a file"
+msgstr ""
+
+#. translators: 1: file extensions, 2: size, e.g. "20 MB".
+#: src/Admin/Strings.php:35
+#, php-format
+msgid "Allowed: %1$s. Up to %2$s."
+msgstr ""
+
+#: src/Admin/Strings.php:36
+msgid "The plugin settings do not allow any files of this kind."
+msgstr ""
+
+#: src/Admin/Strings.php:37
+msgid "The file is too large."
+msgstr ""
+
+#. translators: %s: size, e.g. "20 MB".
+#: src/Admin/Strings.php:39
+#, php-format
+msgid "Up to %s."
+msgstr ""
+
+#: src/Admin/Strings.php:40
+msgid "Uploading the file"
+msgstr ""
+
+#: src/Admin/Strings.php:41
+msgid "Checking the file"
+msgstr ""
+
+#: src/Admin/Strings.php:42
+msgid "Now"
+msgstr ""
+
+#: src/Admin/Strings.php:43
+msgid "After the replacement"
+msgstr ""
+
+#: src/Admin/Strings.php:44
+msgid "Replace"
+msgstr ""
+
+#: src/Admin/Strings.php:45
+msgid "Choose another file"
+msgstr ""
+
+#: src/Admin/Strings.php:46
+msgid "The address of the file stays the same."
+msgstr ""
+
+#: src/Admin/Strings.php:47
+msgid "The file type changes, so the address gets a new extension. Links on the site are updated, the old address redirects to the new one."
+msgstr ""
+
+#: src/Admin/Strings.php:48
+msgid "Saving the old version"
+msgstr ""
+
+#: src/Admin/Strings.php:49
+msgid "Putting the file in place"
+msgstr ""
+
+#: src/Admin/Strings.php:50
+msgid "Preparing image sizes"
+msgstr ""
+
+#: src/Admin/Strings.php:51
+msgid "Updating links on the site"
+msgstr ""
+
+#: src/Admin/Strings.php:52
+msgid "Removing the old files"
+msgstr ""
+
+#: src/Admin/Strings.php:53
+msgid "Clearing caches"
+msgstr ""
+
+#: src/Admin/Strings.php:54
+msgid "You can close this window: the work will go on in the background."
+msgstr ""
+
+#: src/Admin/Strings.php:55
+msgid "The file is replaced"
+msgstr ""
+
+#: src/Admin/Strings.php:56
+msgid "The old version is back"
+msgstr ""
+
+#. translators: %s: number of places.
+#: src/Admin/Strings.php:60
+#, php-format
+msgid "Places where links could not be updated: %s. The old address redirects there."
+msgstr ""
+
+#: src/Admin/Strings.php:61
+msgid "Reload the editor before you go on: it still holds the old address."
+msgstr ""
+
+#: src/Admin/Strings.php:62
+msgid "Open the file"
+msgstr ""
+
+#: src/Admin/Strings.php:64
+msgid "The file was not replaced"
+msgstr ""
+
+#: src/Admin/Strings.php:65
+msgid "Try again"
+msgstr ""
+
+#: src/Admin/Strings.php:66
+msgid "This file has not been replaced yet. Its old versions will appear here."
+msgstr ""
+
+#: src/Admin/Strings.php:67
+msgid "Bring back"
+msgstr ""
+
+#: src/Admin/Strings.php:68
+msgid "Bring this version back? The current file will be kept in the history."
+msgstr ""
+
+#: src/Admin/Strings.php:69
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Strings.php:70
+msgid "Searching the site"
+msgstr ""
+
+#: src/Admin/Strings.php:71
+msgid "No places were found where this file is used."
+msgstr ""
+
+#. translators: %s: number of places.
+#: src/Admin/Strings.php:73
+#, php-format
+msgid "Places found: %s"
+msgstr ""
+
+#: src/Admin/Strings.php:74
+msgid "No connection to the server. Check the internet connection and try again."
+msgstr ""
+
+#: src/Admin/Strings.php:75
+msgid "The server answered with an error. Try again."
+msgstr ""
+
+#: src/Core/Assets.php:95
+msgid "You have unsaved changes"
+msgstr ""
+
+#: src/Links/Usage.php:218
+#: src/Links/Usage.php:230
+#: src/Links/Usage.php:249
+#: src/Links/Usage.php:259
+msgid "No access"
+msgstr ""
+
+#: src/Links/Usage.php:231
+msgid "Category or tag"
+msgstr ""
+
+#: src/Links/Usage.php:242
+msgid "Comment"
+msgstr ""
+
+#: src/Links/Usage.php:250
+msgid "Site settings"
+msgstr ""
+
+#: src/Links/Usage.php:260
+msgid "User"
+msgstr ""
+
+#: src/Media/Library.php:104
+msgid "The current file is not in the uploads folder of this site, so it cannot be replaced."
+msgstr ""
+
+#: src/Media/Library.php:108
+msgid "The server may not write to the folder of this file. Check the file permissions."
+msgstr ""
+
+#: src/Media/Lifecycle.php:93
+msgid "The file was deleted before the work was finished."
+msgstr ""
+
+#: src/Replace/OperationRepository.php:46
+msgid "The database did not accept the data of the replacement."
+msgstr ""
+
+#: src/Replace/Runner.php:111
+msgid "The server stopped the work several times. The file may be too large for its memory or time limit."
+msgstr ""
+
+#: src/Replace/Runner.php:202
+msgid "The uploaded file is gone or was changed after the check. Upload it again."
+msgstr ""
+
+#: src/Replace/Runner.php:253
+msgid "The saved copy of this version is damaged, so it cannot be brought back."
+msgstr ""
+
+#: src/Replace/Runner.php:261
+msgid "Another file now uses the name of the old version. Rename or delete that file first."
+msgstr ""
+
+#: src/Replace/Runner.php:326
+msgid "WordPress could not process the new file."
+msgstr ""
+
+#: src/Replace/Runner.php:525
+msgid "The old file could not be put back automatically; its copy is kept in the history of this file."
+msgstr ""
+
+#: src/Replace/Runner.php:575
+msgid "The saved version no longer exists."
+msgstr ""
+
+#: src/Replace/Runner.php:590
+msgid "The path of the file leads out of the uploads folder."
+msgstr ""
+
+#: src/Replace/Service.php:85
+msgid "Files of this type cannot be replaced."
+msgstr ""
+
+#: src/Replace/Service.php:137
+msgid "This replacement was already started or cancelled."
+msgstr ""
+
+#: src/Replace/Service.php:271
+msgid "This file is being replaced right now. Wait until it is finished."
+msgstr ""
+
+#: src/Rest/Controller.php:160
+msgid "The server did not receive the file. It may be larger than the server allows."
+msgstr ""
+
+#: src/Rest/Controller.php:176
+msgid "The file is larger than the server allows."
+msgstr ""
+
+#: src/Rest/Controller.php:176
+msgid "The file was not uploaded completely. Try again."
+msgstr ""
+
+#: src/Rest/Controller.php:222
+msgid "The new image has other proportions. It may look cropped or stretched where the size is fixed."
+msgstr ""
+
+#: src/Rest/Controller.php:226
+msgid "The new image is smaller than the current one and may look blurred."
+msgstr ""
+
+#: src/Rest/Controller.php:270
+msgid "The server is busy. Trying again…"
+msgstr ""
+
+#: src/Rest/Controller.php:300
+msgid "This version is no longer stored."
+msgstr ""
+
+#: src/Rest/Controller.php:307
+msgid "This replacement no longer exists."
+msgstr ""
+
+#: src/Security/FileValidator.php:63
+#: src/Security/FileValidator.php:212
+msgid "The file could not be read."
+msgstr ""
+
+#: src/Security/FileValidator.php:70
+msgid "The file is empty."
+msgstr ""
+
+#. translators: %s: size limit, e.g. "20 MB".
+#: src/Security/FileValidator.php:75
+#, php-format
+msgid "The file is too large. The limit is %s."
+msgstr ""
+
+#: src/Security/FileValidator.php:82
+msgid "The file name contains a forbidden extension."
+msgstr ""
+
+#: src/Security/FileValidator.php:89
+msgid "This site does not allow SVG files. SVG can be replaced only where the site already allows uploading it, for example with an SVG plugin."
+msgstr ""
+
+#: src/Security/FileValidator.php:93
+msgid "Files of this type are not allowed in the plugin settings."
+msgstr ""
+
+#: src/Security/FileValidator.php:97
+msgid "The new file must be of the same kind as the old one: an image replaces an image, a document replaces a document."
+msgstr ""
+
+#: src/Security/FileValidator.php:132
+msgid "The image has too many pixels to be processed safely."
+msgstr ""
+
+#: src/Security/FileValidator.php:154
+msgid "The file did not pass the security check."
+msgstr ""
+
+#: src/Security/FileValidator.php:170
+msgid "The PHP extension \"fileinfo\" is needed to check files. Ask your hosting provider to switch it on."
+msgstr ""
+
+#: src/Security/FileValidator.php:189
+msgid "WordPress does not allow files of this type on this site, or the content of the file does not match its extension."
+msgstr ""
+
+#: src/Security/FileValidator.php:229
+msgid "The file contains program code and was refused."
+msgstr ""
+
+#: src/Security/FileValidator.php:233
+msgid "The document contains scripts or macros and was refused."
+msgstr ""
+
+#: src/Security/FileValidator.php:330
+msgid "The SVG file is too large to be checked."
+msgstr ""
+
+#: src/Security/FileValidator.php:345
+msgid "The SVG file could not be cleaned safely and was refused."
+msgstr ""
+
+#: src/Security/FileValidator.php:349
+msgid "The file could not be saved on the server."
+msgstr ""
+
+#: src/Security/FileValidator.php:360
+msgid "The content of the file does not match its extension."
+msgstr ""
+
+#. translators: %s: file name.
+#: src/Storage/Disk.php:80
+#, php-format
+msgid "The file %s could not be written. Check the free disk space and the file permissions."
+msgstr ""
+
+#: src/Storage/Vault.php:52
+#: src/Storage/Vault.php:183
+msgid "The folder for old versions could not be created in the uploads folder."
+msgstr ""
+
+#: src/Storage/Vault.php:105
+msgid "The backup copy of the old file is damaged. Nothing was changed."
+msgstr ""
+
+#: src/Storage/Vault.php:123
+msgid "The stored file was not found."
+msgstr ""
+
+#: src/Storage/VersionRepository.php:95
+msgid "The old version of the file could not be saved. Nothing was changed."
+msgstr ""

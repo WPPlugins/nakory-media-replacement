@@ -1,0 +1,364 @@
+// Replacement window. It opens inside other editors, so every rule stays under
+// .nkmr-window and sets what those editors may have changed.
+@use 'abstracts' as *;
+
+.nkmr-window {
+  @include tokens;
+
+  width: min(880px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  border-radius: 16px;
+  background: var(--nkmr-paper);
+  color: var(--nkmr-text);
+  font:
+    14px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  text-align: start;
+  box-shadow: 0 24px 80px rgba(20, 20, 23, 0.35);
+
+  &::backdrop {
+    background: rgba(20, 20, 23, 0.6);
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  p {
+    margin: 0;
+    font-size: inherit;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  :focus-visible {
+    @include focus;
+  }
+
+  &__head {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px 24px;
+    background: linear-gradient(160deg, var(--nkmr-ink-soft) 0%, var(--nkmr-ink) 70%);
+    color: #f3efe6;
+  }
+
+  & &__title {
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-family: var(--nkmr-serif);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  &__name {
+    color: rgba(243, 239, 230, 0.72);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  &__close {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid rgba(232, 211, 160, 0.42);
+    border-radius: 50%;
+    background: none;
+    color: var(--nkmr-gold-light);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--nkmr-gold-light);
+      color: #ffffff;
+    }
+  }
+
+  &__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--nkmr-line);
+  }
+
+  &__tab {
+    margin: 0 0 -1px;
+    padding: 13px 0 11px;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--nkmr-muted);
+    font: inherit;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--nkmr-ink);
+    }
+
+    &[aria-selected='true'] {
+      border-bottom-color: var(--nkmr-gold);
+      color: var(--nkmr-ink);
+      font-weight: 600;
+    }
+  }
+
+  &__body {
+    display: grid;
+    gap: 16px;
+    min-height: 220px;
+    padding: 24px;
+    align-content: start;
+  }
+
+  .nkmr-muted {
+    color: var(--nkmr-muted);
+    font-size: 13px;
+  }
+
+  // ---- Old and new file --------------------------------------------------------------
+
+  .nkmr-compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+
+    @media (max-width: 640px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  .nkmr-card {
+    min-width: 0;
+    margin: 0;
+
+    &__label {
+      margin: 0 0 8px;
+      color: var(--nkmr-ink);
+      font-weight: 600;
+    }
+
+    &__view {
+      display: grid;
+      height: 240px;
+      margin-bottom: 10px;
+      padding: 12px;
+      border: 1px solid var(--nkmr-line);
+      border-radius: var(--nkmr-radius);
+      // Squares make the transparent parts of an image visible.
+      background: repeating-conic-gradient(#efece5 0 25%, #ffffff 0 50%) 0 0 / 20px 20px;
+      place-items: center;
+
+      img {
+        display: block;
+        max-width: 100%;
+        max-height: 214px;
+        object-fit: contain;
+      }
+    }
+
+    &__type {
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--nkmr-ink);
+      color: var(--nkmr-gold-light);
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    &__name {
+      color: var(--nkmr-ink);
+      overflow-wrap: anywhere;
+    }
+  }
+
+  .nkmr-drop {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+    border: 2px dashed #cdbb8c;
+    border-radius: var(--nkmr-radius);
+    background: #fbf8f0;
+    text-align: center;
+    align-content: center;
+    justify-items: center;
+
+    &.is-over {
+      border-color: var(--nkmr-gold-deep);
+      background: var(--nkmr-gold-wash);
+    }
+
+    &__title {
+      color: var(--nkmr-ink);
+      font-family: var(--nkmr-serif);
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    // Reachable by keyboard; the label next to it is what people see.
+    &__input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+
+      &:focus-visible + .nkmr-button {
+        @include focus;
+      }
+    }
+  }
+
+  // ---- Buttons, messages, progress -------------------------------------------------------
+
+  .nkmr-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nkmr-button {
+    display: inline-block;
+    flex: none;
+    margin: 0;
+    padding: 9px 18px;
+    border: 1px solid #b9b3a6;
+    border-radius: 10px;
+    background: var(--nkmr-paper);
+    color: var(--nkmr-ink);
+    font: inherit;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--nkmr-ink);
+    }
+
+    &--primary {
+      border-color: var(--nkmr-ink);
+      background: var(--nkmr-ink);
+      color: #ffffff;
+
+      &:hover {
+        background: #2a2a31;
+      }
+    }
+
+    &:disabled {
+      opacity: 0.55;
+      cursor: default;
+    }
+  }
+
+  .nkmr-notice {
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--nkmr-wash);
+
+    &--warning {
+      background: var(--nkmr-gold-wash);
+      color: #5d4414;
+    }
+
+    &--error {
+      background: var(--nkmr-red-wash);
+      color: var(--nkmr-red);
+    }
+  }
+
+  .nkmr-progress {
+    display: grid;
+    gap: 10px;
+    padding-top: 32px;
+
+    &__text {
+      display: flex;
+      gap: 16px;
+      justify-content: space-between;
+      color: var(--nkmr-ink);
+      font-weight: 600;
+    }
+
+    &__value {
+      font-variant-numeric: tabular-nums;
+    }
+
+    &__bar {
+      height: 10px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: var(--nkmr-line);
+    }
+
+    &__fill {
+      display: block;
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--nkmr-gold);
+      transition: width 0.3s;
+
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+  }
+
+  .nkmr-result {
+    color: var(--nkmr-green);
+    font-family: var(--nkmr-serif);
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.3;
+
+    &--failed {
+      color: var(--nkmr-red);
+    }
+  }
+
+  .nkmr-list {
+    max-height: 420px;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    list-style: none;
+
+    &__item {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0;
+      padding: 12px 2px;
+      border-top: 1px solid var(--nkmr-line);
+      overflow-wrap: anywhere;
+
+      &:first-child {
+        border-top: 0;
+      }
+
+      a {
+        color: var(--nkmr-gold-deep);
+      }
+    }
+  }
+}

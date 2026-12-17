@@ -1,0 +1,26 @@
+// Look of the Nakory plugins: ink, warm paper and a restrained touch of gold.
+@mixin tokens {
+  --nkmr-ink: #141417;
+  --nkmr-ink-soft: #1d1d22;
+  --nkmr-text: #24242a;
+  --nkmr-muted: #65636a;
+  --nkmr-line: #e8e3d8;
+  --nkmr-paper: #ffffff;
+  --nkmr-wash: #f6f4ef;
+  --nkmr-gold: #c9a14a;
+  --nkmr-gold-light: #e8d3a0;
+  --nkmr-gold-deep: #86631f;
+  --nkmr-gold-wash: #f7efdc;
+  --nkmr-red: #a12622;
+  --nkmr-red-wash: #fbeceb;
+  --nkmr-green: #2c6b3f;
+  --nkmr-green-wash: #e9f3ec;
+  --nkmr-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --nkmr-radius: 12px;
+}
+
+@mixin focus {
+  outline: 2px solid var(--nkmr-gold);
+  outline-offset: 2px;
+  box-shadow: none;
+}

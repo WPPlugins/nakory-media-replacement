@@ -1,0 +1,33 @@
+{
+  "name": "nakory-media-replacement",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Nakory Media Replacement: WordPress plugin (front-end build).",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "dev": "node scripts/build.js --dev --watch",
+    "build": "node scripts/build.js",
+    "lint": "pnpm lint:js && pnpm lint:php && pnpm format:check",
+    "lint:js": "eslint .",
+    "lint:js:fix": "eslint . --fix",
+    "lint:php": "composer run lint",
+    "format": "prettier --write \"assets/src/**/*.{js,scss}\" \"scripts/*.js\" \"*.{js,json,md}\"",
+    "format:check": "prettier --check \"assets/src/**/*.{js,scss}\" \"scripts/*.js\" \"*.{js,json,md}\"",
+    "test:php": "composer run test",
+    "zip": "pnpm build && node scripts/zip.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "archiver": "^7.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.0.0",
+    "sass-embedded": "^1.80.0",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

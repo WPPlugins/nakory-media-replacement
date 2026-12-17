@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Nakory Media Replacement">
+  <rect width="128" height="128" rx="28" fill="#141417"/>
+  <rect x="38" y="42" width="52" height="44" rx="8" fill="none" stroke="#c9a14a" stroke-width="5"/>
+  <path d="M42 78l14-15 10 10 8-8 12 13" fill="none" stroke="#c9a14a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 52a38 38 0 0 1 66-17M100 76a38 38 0 0 1-66 17" fill="none" stroke="#e8d3a0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M96 22v14H82M32 106V92h14" fill="none" stroke="#e8d3a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

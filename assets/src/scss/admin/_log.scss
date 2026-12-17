@@ -1,0 +1,56 @@
+// Replacement log.
+@use '../abstracts' as *;
+
+.nkmr-log {
+  .wp-list-table {
+    border-color: var(--nkmr-line);
+    border-radius: var(--nkmr-radius);
+    box-shadow: none;
+    overflow: hidden;
+  }
+
+  .column-file {
+    width: 28%;
+  }
+
+  &__file {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    overflow-wrap: anywhere;
+  }
+
+  &__thumb {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background: var(--nkmr-wash);
+    object-fit: cover;
+  }
+
+  &__note {
+    color: var(--nkmr-muted);
+    font-size: 12px;
+  }
+}
+
+.nkmr-status {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--nkmr-gold-wash);
+  color: var(--nkmr-gold-deep);
+  font-size: 12px;
+  font-weight: 600;
+
+  &--done {
+    background: var(--nkmr-green-wash);
+    color: var(--nkmr-green);
+  }
+
+  &--failed {
+    background: var(--nkmr-red-wash);
+    color: var(--nkmr-red);
+  }
+}
